@@ -1,0 +1,5 @@
+timestamp,event_type,message,payload_json
+2025-08-26 17:56:09,health_assistant,Posture check: relax shoulders; bring screen to eye level.,"{""kind"": ""posture"", ""message"": ""Posture check: relax shoulders; bring screen to eye level."", ""ts"": 1756211168.8726628}"
+2025-08-26 17:56:26,health_assistant,Eyes tired? Try 20-20-20: look 20ft away for 20s.,"{""kind"": ""eye_break"", ""message"": ""Eyes tired? Try 20-20-20: look 20ft away for 20s."", ""ts"": 1756211186.5996506}"
+2025-08-26 20:30:11,health_assistant,Posture check: relax shoulders; bring screen to eye level.,"{""kind"": ""posture"", ""message"": ""Posture check: relax shoulders; bring screen to eye level."", ""ts"": 1756220410.7686117}"
+2025-08-26 20:30:30,health_assistant,Eyes tired? Try 20-20-20: look 20ft away for 20s.,"{""kind"": ""eye_break"", ""message"": ""Eyes tired? Try 20-20-20: look 20ft away for 20s."", ""ts"": 1756220430.3521616}"
